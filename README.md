@@ -8,8 +8,6 @@
 
 </div>
 
-<br>
-
 ## 精選專案
 
 <div align="center">
@@ -22,7 +20,7 @@
   </picture>
 </a>
 
-<br><br>
+<p></p>
 
 <a href="https://lumina.laplusda.com">
   <picture>
@@ -32,7 +30,7 @@
   </picture>
 </a>
 
-<br><br>
+<p></p>
 
 <a href="https://virtualxnews.com/">
   <picture>
@@ -44,8 +42,6 @@
 
 </div>
 
-<br>
-
 ## 技術與聯絡
 
 <div align="center">
@@ -56,7 +52,7 @@
   <img alt="技術工具" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/tech-stack-light.svg" width="830">
 </picture>
 
-<br><br>
+<p></p>
 
 <a href="https://laplusda.com">
   <img src="https://img.shields.io/badge/🌐_Website-laplusda.com-3b82f6?style=for-the-badge" alt="Website">

@@ -1,71 +1,52 @@
-<svg width="830" height="400" viewBox="0 0 830 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="830" height="450" viewBox="0 0 830 450" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#1e3a8a;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="30%" style="stop-color:#1e3a8a"/>
+      <stop offset="70%" style="stop-color:#1e40af"/>
+      <stop offset="100%" style="stop-color:#2563eb"/>
     </linearGradient>
-    <filter id="glass-blur-dark">
-      <feGaussianBlur in="SourceGraphic" stdDeviation="4"/>
+    <filter id="glass-blur">
+      <feGaussianBlur stdDeviation="4"/>
     </filter>
   </defs>
   
-  <!-- Background -->
-  <rect width="830" height="400" fill="url(#bg-dark)" rx="16"/>
+  <rect width="830" height="450" fill="url(#bg-dark)" rx="16"/>
   
-  <!-- Flowing wave shapes -->
-  <path d="M 0 150 Q 207.5 100 415 150 T 830 150 L 830 0 L 0 0 Z" fill="#1e3a8a" opacity="0.5"/>
-  <path d="M 0 250 Q 207.5 300 415 250 T 830 250 L 830 400 L 0 400 Z" fill="#3b82f6" opacity="0.4"/>
+  <path d="M0,180 Q207.5,130 415,180 T830,180 L830,0 L0,0 Z" fill="#1e3a8a" opacity="0.6"/>
+  <path d="M0,220 Q207.5,170 415,220 T830,220 L830,0 L0,0 Z" fill="#2563eb" opacity="0.4"/>
+  <path d="M0,300 Q207.5,350 415,300 T830,300 L830,450 L0,450 Z" fill="#3b82f6" opacity="0.5"/>
+  <path d="M0,340 Q207.5,390 415,340 T830,340 L830,450 L0,450 Z" fill="#60a5fa" opacity="0.4"/>
   
-  <!-- Role pill badge -->
-  <rect x="315" y="80" width="200" height="32" rx="16" fill="#1e293b" fill-opacity="0.9" stroke="#60a5fa" stroke-width="1.5"/>
-  <text x="415" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#93c5fd" text-anchor="middle">
-    Web Developer · AI Builder
-  </text>
+  <rect x="295" y="80" width="240" height="34" rx="17" fill="#1e293b" fill-opacity="0.95" stroke="#60a5fa" stroke-width="2"/>
+  <text x="415" y="103" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#93c5fd" text-anchor="middle" letter-spacing="0.5">Web Developer · AI Builder</text>
   
-  <!-- Name -->
-  <text x="415" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="800" fill="#f8fafc" text-anchor="middle" letter-spacing="-2">
-    Zero
-  </text>
+  <text x="415" y="175" font-family="system-ui,-apple-system,sans-serif" font-size="80" font-weight="900" fill="#f8fafc" text-anchor="middle" letter-spacing="-4">Zero</text>
   
-  <!-- Tagline -->
-  <text x="415" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="400" fill="#cbd5e1" text-anchor="middle">
-    打造 Web 產品與 AI agent 工作流，從構想到部署
-  </text>
+  <text x="415" y="215" font-family="system-ui,-apple-system,sans-serif" font-size="17" font-weight="400" fill="#cbd5e1" text-anchor="middle">打造 Web 產品與 AI agent 工作流，從構想到部署</text>
   
-  <!-- Info chips container -->
   <g>
-    <!-- Chip 1: Location -->
-    <rect x="100" y="250" width="200" height="90" rx="12" fill="#1e293b" fill-opacity="0.6" stroke="#3b82f6" stroke-width="1.5" filter="url(#glass-blur-dark)"/>
-    <rect x="100" y="250" width="200" height="90" rx="12" fill="#1e293b" fill-opacity="0.4" stroke="#3b82f6" stroke-width="1.5"/>
-    <text x="200" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#94a3b8" text-anchor="middle">
-      📍 Based in
-    </text>
-    <text x="200" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9" text-anchor="middle">
-      Taiwan
-    </text>
+    <rect x="90" y="270" width="210" height="110" rx="14" fill="#1e293b" fill-opacity="0.7" stroke="#1e40af" stroke-width="2" filter="url(#glass-blur)"/>
+    <rect x="90" y="270" width="210" height="110" rx="14" fill="#1e293b" fill-opacity="0.5" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="130" cy="305" r="16" fill="#1e3a8a"/>
+    <text x="130" y="313" font-family="system-ui,-apple-system,sans-serif" font-size="20" text-anchor="middle">📍</text>
+    <text x="195" y="300" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#94a3b8">Based in</text>
+    <text x="195" y="325" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="800" fill="#f1f5f9">Taiwan</text>
     
-    <!-- Chip 2: Focus -->
-    <rect x="315" y="250" width="200" height="90" rx="12" fill="#1e293b" fill-opacity="0.6" stroke="#3b82f6" stroke-width="1.5" filter="url(#glass-blur-dark)"/>
-    <rect x="315" y="250" width="200" height="90" rx="12" fill="#1e293b" fill-opacity="0.4" stroke="#3b82f6" stroke-width="1.5"/>
-    <text x="415" y="275" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#94a3b8" text-anchor="middle">
-      🎯 Focus
-    </text>
-    <text x="415" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9" text-anchor="middle">
-      Web · AI Agents
-    </text>
-    <text x="415" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9" text-anchor="middle">
-      Product
-    </text>
+    <rect x="310" y="270" width="210" height="110" rx="14" fill="#1e293b" fill-opacity="0.7" stroke="#1e40af" stroke-width="2" filter="url(#glass-blur)"/>
+    <rect x="310" y="270" width="210" height="110" rx="14" fill="#1e293b" fill-opacity="0.5" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="350" cy="305" r="16" fill="#1e3a8a"/>
+    <text x="350" y="313" font-family="system-ui,-apple-system,sans-serif" font-size="20" text-anchor="middle">🎯</text>
+    <text x="415" y="295" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#94a3b8">Focus</text>
+    <text x="415" y="315" font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="800" fill="#f1f5f9">Web · AI Agents</text>
+    <text x="415" y="335" font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="800" fill="#f1f5f9">Product</text>
     
-    <!-- Chip 3: Now -->
-    <rect x="530" y="250" width="200" height="90" rx="12" fill="#1e293b" fill-opacity="0.6" stroke="#3b82f6" stroke-width="1.5" filter="url(#glass-blur-dark)"/>
-    <rect x="530" y="250" width="200" height="90" rx="12" fill="#1e293b" fill-opacity="0.4" stroke="#3b82f6" stroke-width="1.5"/>
-    <text x="630" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#94a3b8" text-anchor="middle">
-      🚀 Now
-    </text>
-    <text x="630" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#f1f5f9" text-anchor="middle">
-      Building Lumina
-    </text>
+    <rect x="530" y="270" width="210" height="110" rx="14" fill="#1e293b" fill-opacity="0.7" stroke="#1e40af" stroke-width="2" filter="url(#glass-blur)"/>
+    <rect x="530" y="270" width="210" height="110" rx="14" fill="#1e293b" fill-opacity="0.5" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="570" cy="305" r="16" fill="#1e3a8a"/>
+    <text x="570" y="313" font-family="system-ui,-apple-system,sans-serif" font-size="20" text-anchor="middle">🚀</text>
+    <text x="635" y="300" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#94a3b8">Now</text>
+    <text x="635" y="325" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="800" fill="#f1f5f9">Building</text>
+    <text x="635" y="348" font-family="system-ui,-apple-system,sans-serif" font-size="17" font-weight="700" fill="#60a5fa">Lumina</text>
   </g>
 </svg>
