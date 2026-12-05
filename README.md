@@ -19,9 +19,7 @@
     <img alt="ZeroOne - 個人部落格" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/zeroone-light.svg?v=3" width="830">
   </picture>
 </a>
-
-<img alt="" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/gap.svg?v=3" width="830" height="16">
-
+<br><br>
 <a href="https://lumina.laplusda.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/lumina-dark.svg?v=3">
@@ -29,9 +27,7 @@
     <img alt="Lumina - 內容平台" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/lumina-light.svg?v=3" width="830">
   </picture>
 </a>
-
-<img alt="" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/gap.svg?v=3" width="830" height="16">
-
+<br><br>
 <a href="https://virtualxnews.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/vxn-dark.svg?v=3">
