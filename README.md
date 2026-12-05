@@ -2,41 +2,34 @@
 
 # 👋 嗨，我是 Zero
 
-**前端工程師 · 全端專案實踐者 · AI 工作流探索者**
+**寫 code、做網站、玩 AI、看動漫**
 
 </div>
 
-## 🧑‍💻 關於我
+## 關於我
 
-我是一名來自台灣的前端工程師，熱衷於打造具有個人特色的全端專案。主要使用 Vue 3 / Nuxt 生態系，並透過 AI coding agents（agentic workflows、MCP servers）加速開發與部署流程。
+台灣前端工程師，喜歡自己動手做各種有趣的專案。白天寫 Vue 和 TypeScript，晚上研究怎麼讓 AI agents 幫我幹活（agentic workflows、MCP servers 那些）。
 
-工作技術棧：Vue 3、Nuxt、TypeScript、Tailwind CSS、shadcn-vue、Motion/GSAP 動畫、Node.js、Python、Docker。  
-專案皆自行部署與維運。
+技術棧：Vue 3、Nuxt、TypeScript、Tailwind CSS、shadcn-vue、Motion/GSAP 動畫、Node.js、Python、Docker。所有專案都自己部署維運，因為喜歡掌控一切（？）
 
-## 🌟 精選專案
+興趣：Web 開發、動畫效果、AI 工作流、動漫 ACG、VTuber 文化。
 
-<table>
-<tr>
-<td width="50%">
+## 🌐 我的網站
 
 ### [Lumina](https://lumina.laplusda.com)
+自己從頭刻的 Web 應用，有雙主題設計（Daylight / Obsidian Prism）和所見即所得的後台編輯器。最酷的是加了 Admin MCP server，AI agents 可以直接管理內容 —— 因為我太懶得手動更新（笑）
 
-自建的 Web 應用，搭載雙主題設計（Daylight / Obsidian Prism）、所見即所得的後台編輯器（12 個可編輯頁面），以及 Admin MCP server 讓 AI agents 可直接管理內容。
+**Tech:** 全端開發 · 自主託管
 
-**自主託管 · 全端開發**
+### [Virtual X News](https://virtualxnews.com/)
+我經營的動漫 ACG 新聞網站，專注報導 VTubers、動漫、漫畫輕小說，還有 AI x 動漫相關的一切。用 Ghost 架設，因為它夠快夠乾淨。
 
-</td>
-<td width="50%">
+**Topics:** VTubers · Anime/ACG · Manga & Light Novels · AI x Anime
 
-### [ZeroOne](https://laplusda.com)
+### [ZeroOne](https://laplusda.com/)
+我的個人部落格，記錄開發筆記、學習歷程、和各種亂七八糟的技術實驗。不定期更新（取決於我有多忙或多閒）
 
-我的個人網站與技術筆記空間，記錄開發歷程、學習筆記與實驗想法。
-
-**持續更新中**
-
-</td>
-</tr>
-</table>
+**Content:** Dev Notes · Learning · Experiments
 
 ## 🛠️ 技術工具
 
