@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Zero - Frontend Engineer" src="./assets/header-light.svg">
+  <img alt="Zero - Frontend Engineer" src="./assets/header-light.svg" width="100%">
 </picture>
 
 </div>
@@ -20,43 +20,39 @@
 
 ## 專案
 
-<div align="center">
+<p align="center">
+  <a href="https://laplusda.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-zeroone-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-zeroone-light.svg">
+      <img alt="ZeroOne" src="./assets/card-zeroone-light.svg" width="560">
+    </picture>
+  </a>
+</p>
 
-<table>
-<tr>
-<td width="33%">
-<a href="https://laplusda.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-zeroone-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-zeroone.svg">
-    <img alt="ZeroOne" src="./assets/project-zeroone.svg" width="100%">
-  </picture>
-</a>
-</td>
-<td width="33%">
-<a href="https://lumina.laplusda.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-lumina-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-lumina.svg">
-    <img alt="Lumina" src="./assets/project-lumina.svg" width="100%">
-  </picture>
-</a>
-</td>
-<td width="33%">
-<a href="https://virtualxnews.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-virtualxnews-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-virtualxnews.svg">
-    <img alt="Virtual X News" src="./assets/project-virtualxnews.svg" width="100%">
-  </picture>
-</a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://lumina.laplusda.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-lumina-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-lumina-light.svg">
+      <img alt="Lumina" src="./assets/card-lumina-light.svg" width="560">
+    </picture>
+  </a>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://virtualxnews.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-virtualxnews-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-virtualxnews-light.svg">
+      <img alt="Virtual X News" src="./assets/card-virtualxnews-light.svg" width="560">
+    </picture>
+  </a>
+</p>
 
 <br>
+
+## 聯絡方式
 
 <div align="center">
 
@@ -78,7 +74,13 @@
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=silverfantacy&theme=transparent&hide_border=true&stroke=3b82f6&ring=3b82f6&fire=3b82f6&currStreakLabel=64748b&dates=64748b" alt="GitHub streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" 
+    srcset="https://github-readme-streak-stats.herokuapp.com?user=silverfantacy&theme=dark&hide_border=true&stroke=60a5fa&ring=8b5cf6&fire=06b6d4&currStreakLabel=cbd5e1&dates=94a3b8&background=1e293b">
+  <source media="(prefers-color-scheme: light)" 
+    srcset="https://github-readme-streak-stats.herokuapp.com?user=silverfantacy&theme=transparent&hide_border=true&stroke=3b82f6&ring=8b5cf6&fire=06b6d4&currStreakLabel=475569&dates=64748b">
+  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com?user=silverfantacy&theme=transparent&hide_border=true&stroke=3b82f6&ring=8b5cf6&fire=06b6d4&currStreakLabel=475569&dates=64748b">
+</picture>
 
 </div>
 

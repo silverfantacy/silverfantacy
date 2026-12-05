@@ -1,0 +1,40 @@
+<svg width="560" height="180" viewBox="0 0 560 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="card-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="560" height="180" rx="16" fill="url(#card-bg-light)" stroke="#e2e8f0" stroke-width="2"/>
+  
+  <!-- Accent bar -->
+  <rect y="0" width="8" height="180" rx="16" fill="url(#accent-blue)"/>
+  
+  <!-- Icon circle -->
+  <circle cx="50" cy="45" r="20" fill="#dbeafe"/>
+  <circle cx="50" cy="45" r="12" fill="#3b82f6" opacity="0.6"/>
+  
+  <!-- Project name -->
+  <text x="90" y="55" font-family="system-ui, -apple-system, 'Segoe UI', 'Inter', sans-serif" font-size="32" font-weight="700" fill="#1e293b" letter-spacing="-1">
+    ZeroOne
+  </text>
+  
+  <!-- Description -->
+  <text x="30" y="105" font-family="system-ui, -apple-system, 'Segoe UI', 'Inter', sans-serif" font-size="16" font-weight="400" fill="#475569">
+    Personal blog & tech notes
+  </text>
+  
+  <text x="30" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'Inter', sans-serif" font-size="15" font-weight="400" fill="#64748b">
+    Development insights, learning notes, and experiments
+  </text>
+  
+  <!-- URL -->
+  <text x="30" y="160" font-family="'SF Mono', 'Monaco', 'Cascadia Code', monospace" font-size="14" font-weight="500" fill="#3b82f6">
+    laplusda.com
+  </text>
+</svg>
