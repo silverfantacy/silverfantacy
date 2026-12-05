@@ -1,0 +1,25 @@
+<svg width="830" height="164" viewBox="0 0 830 164" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tech-dark" x1="0" y1="0" x2="830" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+  <rect width="830" height="164" rx="18" fill="url(#tech-dark)" stroke="#334155" stroke-width="2"/>
+  <text x="40" y="42" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="800" fill="#f8fafc">技術工具</text>
+  <rect x="31.0" y="68" width="78" height="36" rx="18" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.75"/>
+  <text x="70.0" y="91" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#dbeafe" text-anchor="middle">Vue</text>
+  <rect x="121.0" y="68" width="80" height="36" rx="18" fill="#312e81" stroke="#a5b4fc" stroke-width="1.75"/>
+  <text x="161.0" y="91" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#e0e7ff" text-anchor="middle">Nuxt</text>
+  <rect x="213.0" y="68" width="124" height="36" rx="18" fill="#4c1d95" stroke="#c4b5fd" stroke-width="1.75"/>
+  <text x="275.0" y="91" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#ede9fe" text-anchor="middle">TypeScript</text>
+  <rect x="349.0" y="68" width="98" height="36" rx="18" fill="#064e3b" stroke="#6ee7b7" stroke-width="1.75"/>
+  <text x="398.0" y="91" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#d1fae5" text-anchor="middle">Node.js</text>
+  <rect x="459.0" y="68" width="124" height="36" rx="18" fill="#7c2d12" stroke="#fdba74" stroke-width="1.75"/>
+  <text x="521.0" y="91" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#ffedd5" text-anchor="middle">Cloudflare</text>
+  <rect x="595.0" y="68" width="116" height="36" rx="18" fill="#831843" stroke="#f9a8d4" stroke-width="1.75"/>
+  <text x="653.0" y="91" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#fce7f3" text-anchor="middle">AI Agents</text>
+  <rect x="723.0" y="68" width="76" height="36" rx="18" fill="#155e75" stroke="#67e8f9" stroke-width="1.75"/>
+  <text x="761.0" y="91" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#cffafe" text-anchor="middle">MCP</text>
+  <text x="40" y="136" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="500" fill="#94a3b8">專注於現代 Web 技術與 AI 工作流整合</text>
+</svg>

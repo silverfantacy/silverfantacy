@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/hero-light.svg">
-  <img alt="Zero - Web Developer & AI Builder" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/hero-light.svg" width="830">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/hero-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/hero-light.svg?v=3">
+  <img alt="Zero - Web Developer and AI Builder" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/hero-light.svg?v=3" width="830">
 </picture>
 
 </div>
@@ -14,29 +14,29 @@
 
 <a href="https://laplusda.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/project-zeroone-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/project-zeroone-light.svg">
-    <img alt="ZeroOne - 個人部落格" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/project-zeroone-light.svg" width="830">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/zeroone-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/zeroone-light.svg?v=3">
+    <img alt="ZeroOne - 個人部落格" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/zeroone-light.svg?v=3" width="830">
   </picture>
 </a>
 
-<p></p>
+<br>
 
 <a href="https://lumina.laplusda.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/project-lumina-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/project-lumina-light.svg">
-    <img alt="Lumina - 內容平台" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/project-lumina-light.svg" width="830">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/lumina-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/lumina-light.svg?v=3">
+    <img alt="Lumina - 內容平台" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/lumina-light.svg?v=3" width="830">
   </picture>
 </a>
 
-<p></p>
+<br>
 
 <a href="https://virtualxnews.com/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/project-virtualxnews-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/project-virtualxnews-light.svg">
-    <img alt="Virtual X News - 新聞網站" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/project-virtualxnews-light.svg" width="830">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/vxn-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/vxn-light.svg?v=3">
+    <img alt="Virtual X News - 新聞網站" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/vxn-light.svg?v=3" width="830">
   </picture>
 </a>
 
@@ -47,15 +47,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/tech-stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/tech-stack-light.svg">
-  <img alt="技術工具" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/tech-stack-light.svg" width="830">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/tech-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/tech-light.svg?v=3">
+  <img alt="技術工具" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/tech-light.svg?v=3" width="830">
 </picture>
 
-<p></p>
+<br>
 
 <a href="https://laplusda.com">
-  <img src="https://img.shields.io/badge/🌐_Website-laplusda.com-3b82f6?style=for-the-badge" alt="Website">
+  <img src="https://img.shields.io/badge/Website-laplusda.com-3b82f6?style=for-the-badge" alt="Website">
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/wei-wang-a2857299/">
