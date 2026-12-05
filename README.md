@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Zero - Frontend Engineer" src="./assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/header-light.svg">
+  <img alt="Zero - Frontend Engineer" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/header-light.svg" width="100%">
 </picture>
 
 </div>
@@ -21,15 +21,11 @@
 ## 專案
 
 <p align="center">
-  <img src="./assets/test-card.svg" width="560" alt="Test">
-</p>
-
-<p align="center">
   <a href="https://laplusda.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-zeroone-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-zeroone-light.svg">
-      <img alt="ZeroOne" src="./assets/card-zeroone-light.svg" width="560">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/card-zeroone-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/card-zeroone-light.svg">
+      <img alt="ZeroOne" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/card-zeroone-light.svg" width="560">
     </picture>
   </a>
 </p>
@@ -37,9 +33,9 @@
 <p align="center">
   <a href="https://lumina.laplusda.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-lumina-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-lumina-light.svg">
-      <img alt="Lumina" src="./assets/card-lumina-light.svg" width="560">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/card-lumina-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/card-lumina-light.svg">
+      <img alt="Lumina" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/card-lumina-light.svg" width="560">
     </picture>
   </a>
 </p>
@@ -47,9 +43,9 @@
 <p align="center">
   <a href="https://virtualxnews.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-virtualxnews-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-virtualxnews-light.svg">
-      <img alt="Virtual X News" src="./assets/card-virtualxnews-light.svg" width="560">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/card-virtualxnews-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/card-virtualxnews-light.svg">
+      <img alt="Virtual X News" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/card-virtualxnews-light.svg" width="560">
     </picture>
   </a>
 </p>

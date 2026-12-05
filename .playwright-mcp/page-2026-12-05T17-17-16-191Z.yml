@@ -1,0 +1,201 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e9]:
+      - heading "Navigation Menu" [level=2] [ref=e10]
+      - generic [ref=e11]:
+        - link "Homepage" [ref=e14] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e17]:
+          - navigation "Global" [ref=e18]:
+            - list [ref=e19]:
+              - listitem [ref=e20]:
+                - button "Products" [ref=e22] [cursor=pointer]
+              - listitem [ref=e25]:
+                - button "Developers" [ref=e27] [cursor=pointer]
+              - listitem [ref=e30]:
+                - button "Businesses" [ref=e32] [cursor=pointer]
+              - listitem [ref=e35]:
+                - button "Resources" [ref=e37] [cursor=pointer]
+              - listitem [ref=e40]:
+                - link "Pricing" [ref=e41] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+          - generic [ref=e42]:
+            - button "Search or jump to, type / to search" [ref=e44] [cursor=pointer]
+            - generic [ref=e50]:
+              - link "Sign in" [ref=e52] [cursor=pointer]:
+                - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsilverfantacy%2Fsilverfantacy%2Fblob%2Fcursor%2Fredesign-profile-readme-a597%2FREADME.md
+              - link "Sign up" [ref=e55] [cursor=pointer]:
+                - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fblob%2Fshow&source=header-repo&source_repo=silverfantacy%2Fsilverfantacy
+              - button "Appearance settings" [ref=e58] [cursor=pointer]
+  - main [ref=e65]:
+    - generic "Global navigation menu" [ref=e68]:
+      - navigation "Breadcrumbs" [ref=e71]:
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - link "silverfantacy" [ref=e74] [cursor=pointer]:
+              - /url: /silverfantacy
+          - listitem [ref=e76]:
+            - link "silverfantacy" [ref=e77] [cursor=pointer]:
+              - /url: /silverfantacy/silverfantacy
+      - heading "Repository navigation" [level=2] [ref=e80]
+      - navigation "Repository" [ref=e81]:
+        - list [ref=e82]:
+          - listitem [ref=e83]:
+            - link "Code" [ref=e84] [cursor=pointer]:
+              - /url: /silverfantacy/silverfantacy
+          - listitem [ref=e89]:
+            - link "Issues" [ref=e90] [cursor=pointer]:
+              - /url: /silverfantacy/silverfantacy/issues
+          - listitem [ref=e96]:
+            - link "Pull requests (1)" [ref=e97] [cursor=pointer]:
+              - /url: /silverfantacy/silverfantacy/pulls
+              - generic [ref=e101]: Pull requests
+              - generic [ref=e102]:
+                - generic [aria-hidden] [ref=e103]: "1"
+                - generic [ref=e104]: (1)
+          - listitem [ref=e105]:
+            - link "Actions" [ref=e106] [cursor=pointer]:
+              - /url: /silverfantacy/silverfantacy/actions
+          - listitem [ref=e111]:
+            - link "Projects" [ref=e112] [cursor=pointer]:
+              - /url: /silverfantacy/silverfantacy/projects
+          - listitem [ref=e117]:
+            - link "Security and quality" [ref=e118] [cursor=pointer]:
+              - /url: /silverfantacy/silverfantacy/security
+          - listitem [ref=e123]:
+            - link "Insights" [ref=e124] [cursor=pointer]:
+              - /url: /silverfantacy/silverfantacy/pulse
+    - generic [ref=e139]:
+      - generic [ref=e143]:
+        - generic [ref=e144]:
+          - heading "Expand file tree" [level=2] [ref=e146]:
+            - button "Expand file tree" [ref=e147] [cursor=pointer]
+          - button "cursor/redesign-profile-readme-a597 branch" [ref=e152] [cursor=pointer]:
+            - generic [ref=e153]: cursor/redesign-profile-readme-a597
+          - generic [ref=e158]:
+            - navigation "Breadcrumbs" [ref=e159]:
+              - heading "Breadcrumbs" [level=2] [ref=e160]
+              - list [ref=e161]:
+                - listitem [ref=e162]:
+                  - link "silverfantacy" [ref=e163] [cursor=pointer]:
+                    - /url: /silverfantacy/silverfantacy/tree/cursor/redesign-profile-readme-a597
+            - generic [ref=e164]:
+              - text: /
+              - heading "README.md" [level=1] [ref=e165]
+            - button "Copy path" [ref=e166] [cursor=pointer]
+        - generic [ref=e172]:
+          - combobox "Go to file" [ref=e179]
+          - button "More file actions" [ref=e180] [cursor=pointer]
+      - generic [ref=e183]:
+        - generic [ref=e185]:
+          - heading "Latest commit" [level=2] [ref=e186]
+          - generic [ref=e189]:
+            - heading "History" [level=2] [ref=e190]
+            - link "History" [ref=e191] [cursor=pointer]:
+              - /url: /silverfantacy/silverfantacy/commits/cursor/redesign-profile-readme-a597/README.md
+        - generic [ref=e195]:
+          - generic [ref=e197]:
+            - heading "File metadata and controls" [level=2] [ref=e198]
+            - generic [ref=e199]:
+              - list "File view" [ref=e200]:
+                - listitem [ref=e201]:
+                  - button "Preview" [pressed] [ref=e202] [cursor=pointer]
+                - listitem [ref=e205]:
+                  - button "Code" [ref=e206] [cursor=pointer]
+                - listitem [ref=e209]:
+                  - button "Blame" [ref=e210] [cursor=pointer]
+              - generic "3.23 KB" [ref=e215]: 95 lines (72 loc) · 3.23 KB
+            - generic [ref=e216]:
+              - generic [ref=e218]:
+                - link "Raw" [ref=e220] [cursor=pointer]:
+                  - /url: https://github.com/silverfantacy/silverfantacy/raw/refs/heads/cursor/redesign-profile-readme-a597/README.md
+                - button "Copy raw file" [ref=e224] [cursor=pointer]
+                - button "Download raw file" [ref=e229] [cursor=pointer]
+              - button "Outline" [ref=e233] [cursor=pointer]
+          - region [ref=e237]:
+            - article [ref=e239]:
+              - img "Zero - Frontend Engineer" [ref=e243]
+              - generic [ref=e244]:
+                - heading "關於我" [level=2] [ref=e245]
+                - 'link "Permalink: 關於我" [ref=e246] [cursor=pointer]':
+                  - /url: "#關於我"
+              - paragraph [ref=e249]:
+                - text: 台灣前端工程師，專注於打造個人專案與探索新技術。主要使用
+                - strong [ref=e250]: Vue 3 / Nuxt
+                - text: 生態系開發，並積極研究
+                - strong [ref=e251]: AI coding agents
+                - text: （agentic workflows、MCP servers）來優化開發流程。
+              - paragraph [ref=e252]: 技術棧包含 Vue 3、Nuxt、TypeScript、Tailwind CSS、Motion/GSAP 動畫、Node.js、Python、Docker。所有專案皆自行部署與維運。
+              - generic [ref=e253]:
+                - heading "專案" [level=2] [ref=e254]
+                - 'link "Permalink: 專案" [ref=e255] [cursor=pointer]':
+                  - /url: "#專案"
+              - paragraph [ref=e258]:
+                - link [ref=e259] [cursor=pointer]:
+                  - /url: /silverfantacy/silverfantacy/blob/cursor/redesign-profile-readme-a597/assets/test-card.svg
+                  - img "Test" [ref=e260]
+              - paragraph [ref=e261]:
+                - link [ref=e262] [cursor=pointer]:
+                  - /url: https://laplusda.com/
+                  - img "ZeroOne" [ref=e265]
+              - paragraph [ref=e266]:
+                - link [ref=e267] [cursor=pointer]:
+                  - /url: https://lumina.laplusda.com
+                  - img "Lumina" [ref=e270]
+              - paragraph [ref=e271]:
+                - link [ref=e272] [cursor=pointer]:
+                  - /url: https://virtualxnews.com/
+                  - img "Virtual X News" [ref=e275]
+              - generic [ref=e276]:
+                - heading "聯絡方式" [level=2] [ref=e277]
+                - 'link "Permalink: 聯絡方式" [ref=e278] [cursor=pointer]':
+                  - /url: "#聯絡方式"
+              - generic [ref=e281]:
+                - link [ref=e282] [cursor=pointer]:
+                  - /url: https://laplusda.com
+                  - img "Website" [ref=e283]
+                - link [ref=e284] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/in/wei-wang-a2857299/
+                  - img "LinkedIn" [ref=e285]
+                - link [ref=e286] [cursor=pointer]:
+                  - /url: https://github.com/silverfantacy
+                  - img "GitHub" [ref=e287]
+              - img "GitHub Streak" [ref=e291]
+              - subscript [ref=e293]: Built with care by Zero · Dec 2026
+  - contentinfo [ref=e295]:
+    - heading "Footer" [level=2] [ref=e296]
+    - generic [ref=e297]:
+      - generic [ref=e298]:
+        - link "GitHub Homepage" [ref=e299] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=e302]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e303]:
+        - heading "Footer navigation" [level=3] [ref=e304]
+        - list "Footer navigation" [ref=e305]:
+          - listitem [ref=e306]:
+            - link "Terms" [ref=e307] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e308]:
+            - link "Privacy" [ref=e309] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e310]:
+            - link "Security" [ref=e311] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e312]:
+            - link "Status" [ref=e313] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e314]:
+            - link "Community" [ref=e315] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e316]:
+            - link "Docs" [ref=e317] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e318]:
+            - link "Contact" [ref=e319] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e320]:
+            - button "Manage cookies" [ref=e322] [cursor=pointer]
+          - listitem [ref=e323]:
+            - button "Do not share my personal information" [ref=e325] [cursor=pointer]
