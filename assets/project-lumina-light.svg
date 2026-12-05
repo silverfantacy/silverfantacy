@@ -1,0 +1,21 @@
+<svg width="830" height="140" viewBox="0 0 830 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="glass-bg-light-lumina" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#faf5ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f3e8ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3"/>
+    </filter>
+  </defs>
+  
+  <rect width="830" height="140" rx="16" fill="url(#glass-bg-light-lumina)" fill-opacity="0.8" stroke="#c4b5fd" stroke-width="2" filter="url(#blur)"/>
+  <rect width="830" height="140" rx="16" fill="url(#glass-bg-light-lumina)" fill-opacity="0.4" stroke="#8b5cf6" stroke-width="2"/>
+  
+  <circle cx="50" cy="70" r="24" fill="#8b5cf6" fill-opacity="0.2"/>
+  <text x="50" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="24" text-anchor="middle">✨</text>
+  
+  <text x="100" y="55" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" fill="#1e293b" letter-spacing="-1">Lumina</text>
+  <text x="100" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#475569">內容平台 · Daylight/Obsidian Prism 主題 · WYSIWYG &amp; MCP</text>
+  <text x="100" y="110" font-family="'SF Mono', 'Monaco', 'Cascadia Code', monospace" font-size="13" font-weight="500" fill="#8b5cf6">lumina.laplusda.com →</text>
+</svg>

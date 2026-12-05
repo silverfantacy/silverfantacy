@@ -1,0 +1,21 @@
+<svg width="830" height="140" viewBox="0 0 830 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="glass-bg-dark-vxn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#164e63;stop-opacity:1" />
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3"/>
+    </filter>
+  </defs>
+  
+  <rect width="830" height="140" rx="16" fill="url(#glass-bg-dark-vxn)" fill-opacity="0.7" stroke="#0e7490" stroke-width="2" filter="url(#blur)"/>
+  <rect width="830" height="140" rx="16" fill="url(#glass-bg-dark-vxn)" fill-opacity="0.5" stroke="#06b6d4" stroke-width="2"/>
+  
+  <circle cx="50" cy="70" r="24" fill="#22d3ee" fill-opacity="0.3"/>
+  <text x="50" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="24" text-anchor="middle">📰</text>
+  
+  <text x="100" y="55" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" fill="#f1f5f9" letter-spacing="-1">Virtual X News</text>
+  <text x="100" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="400" fill="#cbd5e1">獨立新聞網站 · 自營內容平台</text>
+  <text x="100" y="110" font-family="'SF Mono', 'Monaco', 'Cascadia Code', monospace" font-size="13" font-weight="500" fill="#22d3ee">virtualxnews.com →</text>
+</svg>
