@@ -20,7 +20,7 @@
   </picture>
 </a>
 
-<br>
+<img alt="" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/gap.svg?v=3" width="830" height="16">
 
 <a href="https://lumina.laplusda.com">
   <picture>
@@ -30,7 +30,7 @@
   </picture>
 </a>
 
-<br>
+<img alt="" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/gap.svg?v=3" width="830" height="16">
 
 <a href="https://virtualxnews.com/">
   <picture>
