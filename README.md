@@ -43,8 +43,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=silverfantacy&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=3b82f6&text_color=6b7280&icon_color=3b82f6" alt="GitHub stats" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com?user=silverfantacy&theme=transparent&hide_border=true&stroke=3b82f6&ring=3b82f6&fire=3b82f6&currStreakLabel=6b7280&dates=6b7280" alt="GitHub streak" />
 
 </div>
