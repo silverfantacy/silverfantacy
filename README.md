@@ -1,65 +1,17 @@
-<div align="center">
+<img src="assets/vitrine/hero.svg" width="100%" alt="Zero. Web Developer · AI Builder. 打造 Web 產品與 AI agent 工作流，從構想一路到部署上線。Based in Taiwan. Focus: Web, AI Agents, Product. Now building Lumina.">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/hero-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/hero-light.svg?v=3">
-  <img alt="Zero - Web Developer and AI Builder" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/hero-light.svg?v=3" width="830">
-</picture>
+<a href="https://laplusda.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine/projects-zeroone-dark.svg"><img src="assets/vitrine/projects-zeroone-light.svg" width="100%" alt="精選專案：ZeroOne，繁體中文技術部落格，laplusda.com"></picture></a>
 
-</div>
+<p><a href="https://lumina.laplusda.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine/projects-lumina-dark.svg"><img src="assets/vitrine/projects-lumina-light.svg" width="50%" alt="Lumina：專業積分行銷平台，lumina.laplusda.com"></picture></a><a href="https://virtualxnews.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine/projects-vxn-dark.svg"><img src="assets/vitrine/projects-vxn-light.svg" width="50%" alt="Virtual X News：獨立新聞網站，virtualxnews.com"></picture></a></p>
 
-## 精選專案
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine/expertise-dark.svg"><img src="assets/vitrine/expertise-light.svg" width="100%" alt="專長：Web 產品、AI Agents、Product"></picture>
 
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine/specs-dark.svg"><img src="assets/vitrine/specs-light.svg" width="100%" alt="技術：Vue、Nuxt、TypeScript、Node.js、Cloudflare、MCP、AI Agents"></picture>
 
-<a href="https://laplusda.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/zeroone-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/zeroone-light.svg?v=3">
-    <img alt="ZeroOne - 個人部落格" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/zeroone-light.svg?v=3" width="830">
-  </picture>
-</a>
-<br><br>
-<a href="https://lumina.laplusda.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/lumina-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/lumina-light.svg?v=3">
-    <img alt="Lumina - 內容平台" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/lumina-light.svg?v=3" width="830">
-  </picture>
-</a>
-<br><br>
-<a href="https://virtualxnews.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/vxn-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/vxn-light.svg?v=3">
-    <img alt="Virtual X News - 新聞網站" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/vxn-light.svg?v=3" width="830">
-  </picture>
-</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine/activity-dark.svg"><img src="assets/vitrine/activity-light.svg" width="100%" alt="活動：近 12 個月的貢獻、活躍天數與連續紀錄"></picture>
 
-</div>
-
-## 技術與聯絡
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/tech-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/tech-light.svg?v=3">
-  <img alt="技術工具" src="https://raw.githubusercontent.com/silverfantacy/silverfantacy/cursor/redesign-profile-readme-a597/assets/v3/tech-light.svg?v=3" width="830">
-</picture>
-
-<br>
-
-<a href="https://laplusda.com">
-  <img src="https://img.shields.io/badge/Website-laplusda.com-3b82f6?style=for-the-badge" alt="Website">
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/wei-wang-a2857299/">
-  <img src="https://img.shields.io/badge/LinkedIn-Wei_Wang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-&nbsp;
-<a href="https://github.com/silverfantacy">
-  <img src="https://img.shields.io/badge/GitHub-silverfantacy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-</div>
+<p align="center">
+  <a href="https://laplusda.com/"><img src="assets/vitrine/link-laplusda-com.svg" alt="laplusda.com"></a>
+  <a href="https://github.com/silverfantacy"><img src="assets/vitrine/link-github.svg" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/wei-wang-a2857299/"><img src="assets/vitrine/link-linkedin.svg" alt="LinkedIn"></a>
+</p>
